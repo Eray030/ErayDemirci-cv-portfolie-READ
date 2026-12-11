@@ -54,7 +54,7 @@ function App() {
             </div>
           </div>
           <div className="hero-card" aria-label="Profiel in het kort">
-            <div className="avatar" aria-hidden="true">ED</div>
+            <img className="avatar" src="/eray-demirci.png" alt="Portret van Eray Demirci" />
             <p className="card-kicker">IN HET KORT</p>
             <h2>Nieuwsgierig van nature.<br />Developer in wording.</h2>
             <div className="hero-card-rule" />
@@ -69,6 +69,9 @@ function App() {
           <a href="mailto:eraydemirci_@outlook.com"><span className="contact-icon" aria-hidden="true">@</span> eraydemirci_@outlook.com</a>
           <a href="https://github.com/Eray030" target="_blank" rel="noreferrer">
             <span className="contact-icon" aria-hidden="true">↗</span> github.com/Eray030
+          </a>
+          <a href="https://www.linkedin.com/in/eray-d-176b3844a/" target="_blank" rel="noreferrer">
+            <span className="contact-icon" aria-hidden="true">in</span> LinkedIn profiel
           </a>
         </section>
 
@@ -93,6 +96,10 @@ function App() {
                   Een moderne website voor een kappersbedrijf. Bezoekers kunnen de diensten,
                   openingstijden en contactgegevens bekijken en direct bellen.
                 </p>
+                <p className="project-learning">
+                  <strong>Wat ik heb geleerd:</strong> een bedrijfswebsite opbouwen en klantgerichte
+                  informatie helder presenteren, met Laravel, React en MySQL.
+                </p>
                 <div className="project-tags">
                   <span>Laravel</span><span>React</span><span>MySQL</span>
                 </div>
@@ -115,6 +122,10 @@ function App() {
                 <p className="project-description">
                   Een persoonlijk dashboard om huiswerk en deadlines op één plek te plannen.
                   Met een takenlijst, kalender en weekoverzicht houd ik mijn schoolwerk en voortgang bij.
+                </p>
+                <p className="project-learning">
+                  <strong>Wat ik heb geleerd:</strong> informatie structureren en taken, deadlines
+                  en voortgang overzichtelijk in een dashboard weergeven.
                 </p>
                 <div className="project-tags">
                   <span>Taken beheren</span><span>Kalender</span><span>Voortgang</span>

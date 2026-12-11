@@ -246,18 +246,14 @@ a {
 }
 
 .avatar {
-  display: grid;
-  width: 56px;
-  height: 56px;
-  margin-bottom: 25px;
-  place-items: center;
-  border: 1px solid rgba(240, 192, 133, 0.45);
+  display: block;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 18px;
+  border: 2px solid rgba(240, 192, 133, 0.6);
   border-radius: 50%;
-  background: #244b3e;
-  color: #f0c085;
-  font-family: Georgia, serif;
-  font-size: 18px;
-  letter-spacing: 0.04em;
+  object-fit: cover;
+  object-position: center 38%;
 }
 
 .card-kicker {
@@ -455,10 +451,23 @@ a {
 
 .project-description {
   max-width: 540px;
-  margin: 9px 0 16px;
+  margin: 9px 0 12px;
   color: #707a72;
   font-size: 12px;
   line-height: 1.8;
+}
+
+.project-learning {
+  margin: 0 0 16px;
+  padding-left: 11px;
+  border-left: 2px solid #d5a171;
+  color: #68756c;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.project-learning strong {
+  color: #405649;
 }
 
 .project-tags {
@@ -866,8 +875,8 @@ a {
   }
 
   .avatar {
-    width: 42px;
-    height: 42px;
+    width: 54px;
+    height: 54px;
     margin-bottom: 12px;
   }
 
